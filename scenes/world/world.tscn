@@ -8,6 +8,7 @@ size = Vector2(256, 8)
 [node name="world" type="Node2D" unique_id=1969508751]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1074726173]
+position = Vector2(2, -1)
 
 [node name="Player" parent="." unique_id=90008996 instance=ExtResource("1_dphjl")]
 
