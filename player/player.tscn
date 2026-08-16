@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dx4q7uak5hrqx"]
+
+[ext_resource type="Script" uid="uid://cpnooqypyq164" path="res://player/player.gd" id="1_oul6g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kqu6x"]
+size = Vector2(10, 16)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=90008996]
+script = ExtResource("1_oul6g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=655781405]
+shape = SubResource("RectangleShape2D_kqu6x")
+
+[node name="CoyoteTimer" type="Timer" parent="." unique_id=909394730]
+
+[node name="JumpBufferTimer" type="Timer" parent="." unique_id=1756741192]
